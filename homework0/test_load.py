@@ -75,10 +75,6 @@ print("Genre columns statstics:")
 print(songs[genre_cols].head())
 
 print()
-print("Genres per song:")
-print(songs[genre_cols].sum(axis=1).describe())
-
-print()
 print("Ten most common genres:")
 print(songs[genre_cols].sum().sort_values(ascending=False).head(10))
 
