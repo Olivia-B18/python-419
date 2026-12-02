@@ -1,0 +1,225 @@
+
+========== PART 1: REGRESSION ==========
+Model type: elastic
+Best parameters:
+	 elastic__alpha : 0.1
+	 elastic__l1_ratio : 0.5
+Training and validation results:
+	 mean_test_neg_mean_squared_error : 795.2422745507124
+	 mean_train_neg_mean_squared_error : 794.3857470512227
+Testing results (as positives):
+	 neg_mean_squared_error : 811.5829043620307
+---------------
+Model type: pcr
+Best parameters:
+	 pcr__n_components : 19
+Training and validation results:
+	 mean_test_neg_mean_squared_error : 795.2088372828553
+	 mean_train_neg_mean_squared_error : 793.7663143951586
+Testing results (as positives):
+	 neg_mean_squared_error : 810.9178817124258
+---------------
+Model type: knn_reg
+Best parameters:
+	 knn_reg__n_neighbors : 100
+Training and validation results:
+	 mean_test_neg_mean_squared_error : 786.1674787600921
+	 mean_train_neg_mean_squared_error : 770.6364021153673
+Testing results (as positives):
+	 neg_mean_squared_error : 803.2521773564604
+---------------
+Model type: dt_reg
+Best parameters:
+	 dt_reg__ccp_alpha : 0.01
+	 dt_reg__max_depth : 4
+	 dt_reg__min_samples_leaf : 15
+Training and validation results:
+	 mean_test_neg_mean_squared_error : 787.7240877121939
+	 mean_train_neg_mean_squared_error : 778.1295618788633
+Testing results (as positives):
+	 neg_mean_squared_error : 805.6297261741473
+---------------
+Model type: bag_reg
+Best parameters:
+	 bag_reg__estimator__max_depth : 4
+	 bag_reg__estimator__max_leaf_nodes : 50
+	 bag_reg__n_estimators : 100
+Training and validation results:
+	 mean_test_neg_mean_squared_error : 775.6813674639664
+	 mean_train_neg_mean_squared_error : 766.9943464928404
+Testing results (as positives):
+	 neg_mean_squared_error : 791.9641224094029
+---------------
+Model type: rf_reg
+Best parameters:
+	 rf_reg__max_depth : 4
+	 rf_reg__max_features : log2
+	 rf_reg__max_leaf_nodes : 100
+	 rf_reg__n_estimators : 200
+Training and validation results:
+	 mean_test_neg_mean_squared_error : 789.5529399119888
+	 mean_train_neg_mean_squared_error : 783.2482522127102
+Testing results (as positives):
+	 neg_mean_squared_error : 807.3424544679676
+---------------
+Model type: boost_reg
+Best parameters:
+	 boost_reg__estimator__max_depth : 4
+	 boost_reg__learning_rate : 0.01
+	 boost_reg__n_estimators : 150
+Training and validation results:
+	 mean_test_neg_mean_squared_error : 777.6779621505455
+	 mean_train_neg_mean_squared_error : 768.7293144461785
+Testing results (as positives):
+	 neg_mean_squared_error : 791.2105361541604
+---------------
+Model type: svr
+Best parameters:
+	 svr__C : 10.0
+	 svr__epsilon : 29.20426136616305
+	 svr__gamma : 0.1
+	 svr__kernel : rbf
+Training and validation results:
+	 mean_test_neg_mean_squared_error : 776.3931574966198
+	 mean_train_neg_mean_squared_error : 762.4444905605426
+Testing results (as positives):
+	 neg_mean_squared_error : 790.4533733455532
+---------------
+
+========== PART 2: CLASSIFICATION ==========
+Model type: log
+Best parameters:
+	 log__C : 1.0
+	 log__l1_ratio : 0.1
+	 log__max_iter : 1000
+	 log__solver : saga
+	 log__tol : 0.001
+Training and validation results:
+	 mean_test_f1_macro : 0.589699142596765
+	 mean_train_f1_macro : 0.5887669203050645
+	 mean_test_accuracy : 0.9092840968472391
+	 mean_train_accuracy : 0.9090837833130117
+Testing results (as positives):
+	 f1_macro : 0.5833915580218755
+	 accuracy : 0.908596906785565
+---------------
+Model type: pcc
+Best parameters:
+	 log__C : 1.0
+	 pcc__n_components : 19
+Training and validation results:
+	 mean_test_f1_macro : 0.5896541030194005
+	 mean_train_f1_macro : 0.5888923861949638
+	 mean_test_accuracy : 0.9092492597108517
+	 mean_train_accuracy : 0.9090924925971084
+Testing results (as positives):
+	 f1_macro : 0.5833915580218755
+	 accuracy : 0.908596906785565
+---------------
+Model type: knn_cla
+Best parameters:
+	 knn_cla__n_neighbors : 50
+Training and validation results:
+	 mean_test_f1_macro : 0.5894708097440271
+	 mean_train_f1_macro : 0.5925285912569073
+	 mean_test_accuracy : 0.910259536666086
+	 mean_train_accuracy : 0.9109824072461243
+Testing results (as positives):
+	 f1_macro : 0.5854243357084938
+	 accuracy : 0.9102689145882681
+---------------
+Model type: dt_cla
+Best parameters:
+	 dt_cla__ccp_alpha : 0.0
+	 dt_cla__max_depth : 2
+	 dt_cla__min_samples_leaf : 5
+Training and validation results:
+	 mean_test_f1_macro : 0.5839602629348437
+	 mean_train_f1_macro : 0.5843989689057948
+	 mean_test_accuracy : 0.9105730708935725
+	 mean_train_accuracy : 0.91060790802996
+Testing results (as positives):
+	 f1_macro : 0.581943572416246
+	 accuracy : 0.9105475825553853
+---------------
+Model type: bag_cla
+Best parameters:
+	 bag_cla__estimator__max_depth : 3
+	 bag_cla__estimator__max_leaf_nodes : 10
+	 bag_cla__n_estimators : 10
+Training and validation results:
+	 mean_test_f1_macro : 0.5856023443220402
+	 mean_train_f1_macro : 0.5863368086139447
+	 mean_test_accuracy : 0.9105382337571852
+	 mean_train_accuracy : 0.9107820937118968
+Testing results (as positives):
+	 f1_macro : 0.5825685521395088
+	 accuracy : 0.9102689145882681
+---------------
+Model type: rf_cla
+Best parameters:
+	 rf_cla__max_depth : 4
+	 rf_cla__max_features : sqrt
+	 rf_cla__max_leaf_nodes : 100
+	 rf_cla__n_estimators : 100
+Training and validation results:
+	 mean_test_f1_macro : 0.47830401413423373
+	 mean_train_f1_macro : 0.4822618233359825
+	 mean_test_accuracy : 0.90353596934332
+	 mean_train_accuracy : 0.9040149799686465
+Testing results (as positives):
+	 f1_macro : 0.47643577686938315
+	 accuracy : 0.9046955552459245
+---------------
+Model type: boost_cla
+Best parameters:
+	 boost_cla__estimator__max_depth : 3
+	 boost_cla__learning_rate : 1.0
+	 boost_cla__n_estimators : 150
+Training and validation results:
+	 mean_test_f1_macro : 0.5997031275479763
+	 mean_train_f1_macro : 0.5958458870269497
+	 mean_test_accuracy : 0.9111304650757708
+	 mean_train_accuracy : 0.9108691865528653
+Testing results (as positives):
+	 f1_macro : 0.5811812680033488
+	 accuracy : 0.9083182388184479
+---------------
+Model type: svc
+Best parameters:
+	 svc__C : 0.1
+	 svc__gamma : 0.01
+	 svc__kernel : rbf
+Training and validation results:
+	 mean_test_f1_macro : 0.5862966411955236
+	 mean_train_f1_macro : 0.5867927358074307
+	 mean_test_accuracy : 0.9105730708935725
+	 mean_train_accuracy : 0.9105817801776693
+Testing results (as positives):
+	 f1_macro : 0.582737425121357
+	 accuracy : 0.9104082485718267
+---------------
+
+========== PART 3: COMPARISON ==========
+
+Regression DataFrame:
+       Model                                                                                                  Best hyperparameters      CV MSE Training MSE    Test MSE
+0    elastic                                                                     {'elastic__alpha': 0.1, 'elastic__l1_ratio': 0.5}  795.242275   794.385747  811.582904
+1        pcr                                                                                             {'pcr__n_components': 19}  795.208837   793.766314  810.917882
+2    knn_reg                                                                                         {'knn_reg__n_neighbors': 100}  786.167479   770.636402  803.252177
+3     dt_reg                                   {'dt_reg__ccp_alpha': 0.01, 'dt_reg__max_depth': 4, 'dt_reg__min_samples_leaf': 15}  787.724088   778.129562  805.629726
+4    bag_reg          {'bag_reg__estimator__max_depth': 4, 'bag_reg__estimator__max_leaf_nodes': 50, 'bag_reg__n_estimators': 100}  775.681367   766.994346  791.964122
+5     rf_reg  {'rf_reg__max_depth': 4, 'rf_reg__max_features': 'log2', 'rf_reg__max_leaf_nodes': 100, 'rf_reg__n_estimators': 200}   789.55294   783.248252  807.342454
+6  boost_reg              {'boost_reg__estimator__max_depth': 4, 'boost_reg__learning_rate': 0.01, 'boost_reg__n_estimators': 150}  777.677962   768.729314  791.210536
+7        svr                          {'svr__C': 10.0, 'svr__epsilon': 29.20426136616305, 'svr__gamma': 0.1, 'svr__kernel': 'rbf'}  776.393157   762.444491  790.453373
+
+Classification DataFrame:
+       Model                                                                                                  Best hyperparameters CV Accuracy Training Accuracy Test Accuracy CV macro-F1 Training macro-F1 Test macro-F1
+0        log                {'log__C': 1.0, 'log__l1_ratio': 0.1, 'log__max_iter': 1000, 'log__solver': 'saga', 'log__tol': 0.001}    0.909284          0.909084      0.908597    0.589699          0.588767      0.583392
+1        pcc                                                                              {'log__C': 1.0, 'pcc__n_components': 19}    0.909249          0.909092      0.908597    0.589654          0.588892      0.583392
+2    knn_cla                                                                                          {'knn_cla__n_neighbors': 50}     0.91026          0.910982      0.910269    0.589471          0.592529      0.585424
+3     dt_cla                                     {'dt_cla__ccp_alpha': 0.0, 'dt_cla__max_depth': 2, 'dt_cla__min_samples_leaf': 5}    0.910573          0.910608      0.910548     0.58396          0.584399      0.581944
+4    bag_cla           {'bag_cla__estimator__max_depth': 3, 'bag_cla__estimator__max_leaf_nodes': 10, 'bag_cla__n_estimators': 10}    0.910538          0.910782      0.910269    0.585602          0.586337      0.582569
+5     rf_cla  {'rf_cla__max_depth': 4, 'rf_cla__max_features': 'sqrt', 'rf_cla__max_leaf_nodes': 100, 'rf_cla__n_estimators': 100}    0.903536          0.904015      0.904696    0.478304          0.482262      0.476436
+6  boost_cla               {'boost_cla__estimator__max_depth': 3, 'boost_cla__learning_rate': 1.0, 'boost_cla__n_estimators': 150}     0.91113          0.910869      0.908318    0.599703          0.595846      0.581181
+7        svc                                                             {'svc__C': 0.1, 'svc__gamma': 0.01, 'svc__kernel': 'rbf'}    0.910573          0.910582      0.910408    0.586297          0.586793      0.582737

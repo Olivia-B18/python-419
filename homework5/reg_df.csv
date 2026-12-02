@@ -1,0 +1,8 @@
+elastic,"{'elastic__alpha': 0.1, 'elastic__l1_ratio': 0.5}",795.2422745507124,794.3857470512227,811.5829043620307
+pcr,{'pcr__n_components': np.int64(19)},795.2088372828553,793.7663143951586,810.9178817124258
+knn_reg,{'knn_reg__n_neighbors': 100},786.1674787600921,770.6364021153673,803.2521773564604
+dt_reg,"{'dt_reg__ccp_alpha': 0.01, 'dt_reg__max_depth': 4, 'dt_reg__min_samples_leaf': 15}",787.7240877121939,778.1295618788633,805.6297261741473
+bag_reg,"{'bag_reg__estimator__max_depth': 4, 'bag_reg__estimator__max_leaf_nodes': 50, 'bag_reg__n_estimators': 100}",775.6813674639664,766.9943464928404,791.9641224094029
+rf_reg,"{'rf_reg__max_depth': 4, 'rf_reg__max_features': 'log2', 'rf_reg__max_leaf_nodes': 100, 'rf_reg__n_estimators': 200}",789.5529399119888,783.2482522127102,807.3424544679676
+boost_reg,"{'boost_reg__estimator__max_depth': 4, 'boost_reg__learning_rate': 0.01, 'boost_reg__n_estimators': 150}",777.6779621505455,768.7293144461785,791.2105361541604
+svr,"{'svr__C': 10.0, 'svr__epsilon': np.float64(29.20426136616305), 'svr__gamma': 0.1, 'svr__kernel': 'rbf'}",776.3931574966198,762.4444905605426,790.4533733455532
